@@ -14,6 +14,6 @@ The goal in challenges is to get as many grade points as you can.
 | Challenge 7        | Hard Mode             | Rank requirements are 1.5× higher.                                 |
 | Challenge 8        | One Try+              | C1, but you have to get S rank or above to unlock modes.           |
 | Challenge 9        | One Try++             | C1, but you have to get U rank or above to unlock modes.           |
-| Challenge 10 [WIP] | Pentomino Pain        | Stack with pentominoes.                                            |
+| Challenge 10       | Pentomino Pain        | Stack with pentominoes.                                            |
 | Challenge 11       | Unlucky               | Drought+ randomizer.                                               |
 | Challenge 12       | Unlucky+              | Drought+ randomizer, combined with Challenge 2.                    |
